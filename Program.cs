@@ -6,5 +6,6 @@ class Program
     {
         Console.WriteLine("=== Task Manager ===");
         TaskManager.ShowTasks();
+        TaskManager.AddTask();
     }
 }
