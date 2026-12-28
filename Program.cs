@@ -2,7 +2,7 @@
 
 class Program
 {
-    class void Main()
+    static void Main()
     {
         Console.WriteLine("=== Task Manager ===");
         TaskManager.ShowTasks();
